@@ -1,0 +1,43 @@
+
+--- Function 1 ---
+(1001, 'ASP.NET UNLEASHED', 4, 'ASP', datetime.date(2002, 4, 2), 'HARD COVER', 513)
+(1002, 'ORACLE10G COMP. REF.', 3, 'ORA', datetime.date(2005, 5, 1), 'PAPER BACK', 661)
+(1003, 'MASTERING EJB', 1, 'JEE', datetime.date(2005, 2, 3), 'PAPER BACK', 546)
+(1004, 'JAVA COMP. REF', 3, 'JAVA', datetime.date(2005, 4, 3), 'PAPER BACK', 574)
+(1005, 'PRO. VB.NET', 2, 'VB', datetime.date(2005, 6, 15), 'HARD COVER', 518)
+(1006, 'INTRO. VB.NET', 2, 'VB', datetime.date(2002, 12, 2), 'PAPER BACK', 404)
+
+--- Function 4 ---
+(1, 'WILLEY')
+(4, 'TECHMEDIA')
+
+--- Function 5 ---
+(103, 'DAVAID HUNTER', 2)
+(102, 'JAMES GOODWILL', 1)
+(104, 'STEPHEN WALTHER', 1)
+(105, 'KEVIN LONEY', 1)
+(106, 'ED. ROMANS', 1)
+
+--- Function 6 ---
+('JAVA COMP. REF',)
+('ASP.NET UNLEASHED',)
+('ORACLE10G COMP. REF.',)
+('MASTERING EJB',)
+
+--- Function 7 ---
+('TECHMEDIA',)
+('WROX',)
+
+--- Function 8 ---
+('JAMES GOODWILL',)
+
+--- Function 9 ---
+('STEPHEN WALTHER', 'WALTHER@GMAIL.COM')
+
+--- Function 10 ---
+(1001, 'ASP.NET UNLEASHED', datetime.date(2002, 4, 2), 513)
+(1002, 'ORACLE10G COMP. REF.', datetime.date(2005, 5, 1), 661)
+(1003, 'MASTERING EJB', datetime.date(2005, 2, 3), 546)
+(1004, 'JAVA COMP. REF', datetime.date(2005, 4, 3), 574)
+(1005, 'PRO. VB.NET', datetime.date(2005, 6, 15), 518)
+(1006, 'INTRO. VB.NET', datetime.date(2002, 12, 2), 404)
